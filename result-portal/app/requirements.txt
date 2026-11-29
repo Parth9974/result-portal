@@ -1,0 +1,8 @@
+Flask>=3.0,<4
+SQLAlchemy>=2.0,<3
+PyMySQL>=1.1,<2
+cryptography>=42
+Faker>=25
+gunicorn>=22
+
+boto3>=1.34
